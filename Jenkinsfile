@@ -18,7 +18,7 @@ pipeline {
         // 发布到线上的分支
         RELEASE_BRANCH = 'main'
         // Worker Preview 的自定义预览域名
-        PREVIEW_DOMAIN = 'health.sharkdat.com'
+        PREVIEW_DOMAIN = 'healthit.sharkdat.com'
         // Cloudflare API Token（Jenkins Secret text 凭据，需要 Workers Scripts:Edit 权限）
         CLOUDFLARE_API_TOKEN = credentials('sharkdat-cloudflare-api-token')
         // Cloudflare Account ID（Secret text 凭据）。设置后 wrangler 不再调用 /memberships 查询账号，
