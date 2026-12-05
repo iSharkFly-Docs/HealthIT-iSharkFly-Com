@@ -12,7 +12,7 @@ pipeline {
     }
 
     environment {
-        PRJ_NAME = 'health-isharkfly-com'
+        PRJ_NAME = 'healthit-isharkfly-com'
         // 显式指定 wrangler 配置文件
         WRANGLER_CONFIG = 'wrangler.jsonc'
         // 发布到线上的分支
@@ -90,7 +90,7 @@ pipeline {
 
                         // PR 或其他分支：创建/更新 Worker Preview，不影响线上流量
                         // 访问地址：https://<previewName>.health.sharkdat.com
-                        //          https://<previewName>-health-isharkfly-com.huyuchengus.workers.dev
+                        //          https://<previewName>-healthit-isharkfly-com.huyuchengus.workers.dev
                         def branchArg = env.CHANGE_ID
                             ? "pr-${env.CHANGE_ID}"
                             : env.BRANCH_NAME
